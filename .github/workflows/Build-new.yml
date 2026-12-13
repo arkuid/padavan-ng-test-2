@@ -1,4 +1,4 @@
-name: Build Firmware new
+name: Build Firmware upd
 
 on:
   workflow_dispatch:
@@ -38,7 +38,7 @@ permissions:
 
 jobs:
   check-toolchain-changes:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     outputs:
       toolchain-changed: ${{ steps.check-toolchain.outputs.toolchain-changed }}
       toolchain-commit-sha: ${{ steps.check-toolchain.outputs.commit-sha }}
