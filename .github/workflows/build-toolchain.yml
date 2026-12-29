@@ -10,7 +10,7 @@ permissions:
 
 jobs:
   build-toolchain:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     env:
       TOOLCHAIN_NAME: "padavan-toolchain"
       TOOLCHAIN_FILE: "toolchain.tzst"
